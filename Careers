@@ -1,0 +1,196 @@
+// FILE: app/page.tsx
+
+export default function PremiumCVWebsite() {
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-black via-slate-950 to-blue-950 text-white font-sans">
+      {/* HERO SECTION */}
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_right,_gold,_transparent_35%)]"></div>
+
+        <div className="max-w-7xl mx-auto px-6 py-20 lg:py-28 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+          <div>
+            <div className="inline-block px-4 py-2 rounded-full border border-yellow-500 text-yellow-400 text-sm tracking-widest uppercase mb-6">
+              Premium Resume Writing Services
+            </div>
+
+            <h1 className="text-5xl md:text-7xl font-black leading-tight mb-6">
+              Stand Out.
+              <span className="block text-yellow-400">Get Hired.</span>
+            </h1>
+
+            <p className="text-lg md:text-xl text-slate-300 leading-relaxed mb-8 max-w-xl">
+              Professional CVs, resumes, LinkedIn optimization, and cover letters crafted to position you as the best candidate in competitive job markets.
+            </p>
+
+            <div className="flex flex-wrap gap-4 mb-10">
+              <button className="bg-yellow-500 hover:bg-yellow-400 transition-all duration-300 text-black font-bold px-8 py-4 rounded-2xl shadow-2xl">
+                Get Started
+              </button>
+
+              <button className="border border-slate-500 hover:border-yellow-400 hover:text-yellow-400 transition-all duration-300 px-8 py-4 rounded-2xl">
+                View Samples
+              </button>
+            </div>
+
+            <div className="flex flex-wrap gap-8 text-sm text-slate-300">
+              <div>
+                <p className="text-3xl font-bold text-yellow-400">500+</p>
+                <p>CVs Delivered</p>
+              </div>
+
+              <div>
+                <p className="text-3xl font-bold text-yellow-400">98%</p>
+                <p>Client Satisfaction</p>
+              </div>
+
+              <div>
+                <p className="text-3xl font-bold text-yellow-400">24/7</p>
+                <p>Support</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="relative">
+            <div className="absolute -inset-4 bg-yellow-500/20 blur-3xl rounded-full"></div>
+
+            <div className="relative bg-white text-black rounded-3xl p-8 shadow-2xl border border-slate-200 rotate-2 hover:rotate-0 transition-all duration-500">
+              <div className="border-b pb-4 mb-4">
+                <h2 className="text-3xl font-black">JAMES ANDERSON</h2>
+                <p className="text-slate-600">Marketing Manager</p>
+              </div>
+
+              <div className="space-y-4 text-sm text-slate-700">
+                <div>
+                  <h3 className="font-bold text-black mb-2">Professional Summary</h3>
+                  <p>
+                    Results-driven professional with expertise in leadership, digital strategy, and performance growth.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="font-bold text-black mb-2">Experience</h3>
+                  <ul className="list-disc ml-5 space-y-1">
+                    <li>Led high-performing marketing teams</li>
+                    <li>Increased company engagement and revenue</li>
+                    <li>Optimized branding and campaign execution</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 className="font-bold text-black mb-2">Skills</h3>
+                  <div className="flex flex-wrap gap-2">
+                    <span className="bg-slate-100 px-3 py-1 rounded-full">Leadership</span>
+                    <span className="bg-slate-100 px-3 py-1 rounded-full">Digital Marketing</span>
+                    <span className="bg-slate-100 px-3 py-1 rounded-full">Strategy</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SERVICES */}
+      <section className="max-w-7xl mx-auto px-6 py-20">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-black mb-4">
+            Premium Career Services
+          </h2>
+          <p className="text-slate-400 max-w-2xl mx-auto text-lg">
+            Designed to help professionals secure interviews, promotions, and international opportunities.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {[
+            {
+              title: 'Professional CV Writing',
+              desc: 'ATS-friendly CVs designed to increase interview chances.',
+            },
+            {
+              title: 'Executive Resumes',
+              desc: 'High-impact executive documents for senior professionals.',
+            },
+            {
+              title: 'LinkedIn Optimization',
+              desc: 'Transform your LinkedIn profile into a recruiter magnet.',
+            },
+            {
+              title: 'Cover Letters',
+              desc: 'Persuasive cover letters tailored for each role.',
+            },
+          ].map((service, i) => (
+            <div
+              key={i}
+              className="bg-white/5 backdrop-blur-lg border border-white/10 hover:border-yellow-500 transition-all duration-300 rounded-3xl p-8 hover:-translate-y-2"
+            >
+              <div className="w-14 h-14 rounded-2xl bg-yellow-500 text-black flex items-center justify-center text-2xl font-black mb-6">
+                {i + 1}
+              </div>
+
+              <h3 className="text-2xl font-bold mb-4">{service.title}</h3>
+              <p className="text-slate-400 leading-relaxed">{service.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* WHY CHOOSE US */}
+      <section className="bg-white/5 backdrop-blur-lg border-y border-white/10">
+        <div className="max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <h2 className="text-4xl md:text-5xl font-black mb-8 leading-tight">
+              Why Clients Choose Our Service
+            </h2>
+
+            <div className="space-y-6">
+              {[
+                'ATS-optimized formatting',
+                'Luxury modern designs',
+                'Industry-specific customization',
+                'Fast turnaround times',
+                'Professional career branding',
+              ].map((item, i) => (
+                <div key={i} className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-full bg-yellow-500 text-black font-bold flex items-center justify-center">
+                    ✓
+                  </div>
+                  <p className="text-lg text-slate-200">{item}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="bg-gradient-to-br from-yellow-500 to-yellow-300 rounded-3xl p-10 text-black shadow-2xl">
+            <p className="uppercase tracking-widest font-bold mb-4">
+              Contact Us
+            </p>
+
+            <h3 className="text-4xl font-black mb-6">
+              Ready To Elevate Your Career?
+            </h3>
+
+            <p className="text-lg mb-8 leading-relaxed">
+              Let us create a professional CV that positions you ahead of other applicants.
+            </p>
+
+            <div className="space-y-4 text-lg font-semibold">
+              <p>📞 +254 108 946 659</p>
+              <p>📧 yourbusiness@email.com</p>
+              <p>📍 Nairobi, Kenya</p>
+            </div>
+
+            <button className="mt-8 bg-black hover:bg-slate-900 transition-all duration-300 text-white px-8 py-4 rounded-2xl font-bold">
+              WhatsApp Now
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="py-10 text-center border-t border-white/10 text-slate-500">
+        <p>© 2026 CV Atelier — Premium Resume Writing Services</p>
+      </footer>
+    </div>
+  )
+}
